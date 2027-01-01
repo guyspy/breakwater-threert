@@ -1,0 +1,30 @@
+{
+  "name": "蝕潮 · BREAKWATER",
+  "id": "dev.breakwater.eclipse",
+  "version": "0.1.0",
+  "build": 1,
+  "entry": "static/entry.js",
+  "html": "page.html",
+  "root": "static",
+  "assets": "static",
+  "renderer": "hybrid",
+  "resolution": 720,
+  "description": "在日蝕與潮汐間探索破浪塢、微光鎮與鹽原。繁體中文 / English · ThreeRT 測試版",
+  "web": "https://breakwater.phsu-31c.workers.dev/",
+  "poster": "https://breakwater-threert.phsu-31c.workers.dev/game/assets/title.webp",
+  "package": "https://breakwater-threert.phsu-31c.workers.dev/game/",
+  "input": {
+    "keyboard": {
+      "needs": [
+        "input.text",
+        "input.pointer"
+      ]
+    },
+    "touch": {
+      "needs": [
+        "input.touch"
+      ],
+      "controls": "page"
+    }
+  }
+}
