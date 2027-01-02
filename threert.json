@@ -1,8 +1,8 @@
 {
   "name": "蝕潮 · BREAKWATER",
   "id": "dev.breakwater.eclipse",
-  "version": "0.1.1",
-  "build": 2,
+  "version": "0.1.2",
+  "build": 3,
   "entry": "static/entry.js",
   "html": "page.html",
   "root": "static",
